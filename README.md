@@ -9,7 +9,6 @@ A single-page static portfolio (HTML + CSS, no build step) hosted on GitHub Page
 ```
 index.html                      # the whole site (headshot embedded)
 assets/Jonathan_Choi_Resume.pdf # resume linked from the site
-.nojekyll                       # serve files as-is on GitHub Pages
 ```
 
 ## Run locally
